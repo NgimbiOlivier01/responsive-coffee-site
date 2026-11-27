@@ -1,0 +1,483 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+/* I think all the page styling..... */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    
+}
+
+/* IN Need for explanation.... */
+:root {
+/*.Colors */
+--white-color: #fff;
+--dark-color: #252525;
+---primary-color:#3b141c;
+--secondary-color: #f3961c;
+--light-pink-color:#faf4f5;
+---medium-gray-color:#ccc; 
+
+/* Font size */
+--font-size-s: 0.9rem;
+--font-size-n: 1rem;
+--font-size-m: 1.12rem;
+--font-size-1: 1.5rem;
+--font-size-xl: 2rem;
+--font-size-xxl: 2.3rem;
+
+/* Font weight */ 
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700; 
+
+/* Border radius */ 
+--border-radius-s: 8px; 
+--border-radius-m: 30px; 
+--border-radius-circle: 50%;
+
+/* Site max width */ 
+--site-max-width: 1300px;
+
+}
+
+/* Stylings for the whole site for these elements.....  */
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+button{
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+img{
+    width: 100%;
+}
+
+.section-content{
+    margin: 0 auto;
+    padding: 0 20px;
+    /* It's about (REDRESSER)all the items or elements to the Same and Fixed position, on the line... */
+    max-width: var(--site-max-width);
+}
+
+/* This is from 'about section' the title elements...  */
+.section-title {
+    text-align: center;
+    padding: 60px 0 100px;
+    text-transform: uppercase;
+    font-size: var(--font-size-xl);
+}
+
+
+.section-title::after {
+    content: "";
+    width: 80px;
+    height: 5px;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: var(--border-radius-s);
+    background: var(--secondary-color);
+}
+/* ----- Up to Here the styling ------ */
+
+
+/* IT'S ABOUT NAVBAR STYLING: */
+/* Containing all the HEADER including logo, Navmenu, nav-link..... */
+header{
+    position: fixed; 
+    width: 100%;
+    z-index: 5;
+    background: var(---primary-color);
+
+}
+
+/* This is about the Entire HEADER with NAVBAR icluding all the logo and nav-items and links... */
+header .navbar{
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* This is about Styling the LOGO-TEXT ITEMS in the page.... */
+.navbar .nav-logo .logo-text {
+    color: var(--white-color);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+}
+
+/* This is about the all NAVBAR, Menu including all the elements disposition.... */
+.navbar .nav-menu{
+    display: flex;
+    gap: 10px;
+}
+
+/* This is about Styling the NAV-LINK ITEMS in the page.... */
+ .navbar .nav-menu .nav-link {
+    padding: 10px 18px;
+    color: var(--white-color);
+    font-size: var(--font-size-m);
+    /* background: var(--secondary-color); */
+    border-radius: var(--border-radius-m);
+    transition: 0.3s ease;
+ }
+
+ /* This is about the NAV-LINK Hover animation style */
+ .navbar .nav-menu .nav-link:hover{
+    color: var(---primary-color);
+    background: var(--secondary-color);
+ }
+
+ /* This is about the MENU Close and Open button from NAV .... */
+ .navbar :where(#menu-close-button, #menu-open-button){
+    display: none;
+ }
+
+ /* HERE SECTIONS PARTS..... */
+
+ /* This is about all the contents inside the HERO-SECTION_CONTAINER element: */
+ .hero-setion{
+    min-height: 100vh;
+    background: var(---primary-color);
+ }
+
+/* This is the SECTION-CONTENT that conatins all the elements of that parts in it.... */
+ .hero-setion .section-content{
+    display: flex;
+    align-items: center;
+    /* This is like it putting the contents on the middle of page */
+    min-height: 100vh;
+    color: var(--white-color);
+    justify-content: space-between;
+ }
+
+ /* This is about the TITLE element..... */
+ .hero-setion .hero-details .title{
+    font-size: var(--font-size-xxl);
+    color: var(--secondary-color);
+    font-family: "Miniver", sans-serif;
+ }
+
+ /* This is about the SUBTITLE element.... */
+ .hero-setion .hero-details .subtitle{
+    margin-top: 8px;
+    max-width: 70%;
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+ }
+
+ /* This is about the DESCRIPTION element inside the 'DIV-hero-details' */
+ .hero-setion .hero-details .description{
+    max-width: 70%;
+    margin: 24px 0 40px;
+    font-size: var(--font-size-m);
+ }
+
+ /* This is about the CONTAINER of BUTTON in the section... */
+ .hero-setion .hero-details .buttons {
+    display: flex;
+    gap: 23px;
+ }
+
+ /* This is about the BUTTON (the two button on the section) elements..... */
+ .hero-setion .hero-details .button {
+    padding: 10px 26px;
+    border: 2px solid transparent;
+    color: var(---primary-color);
+    border-radius: var(--border-radius-m);
+    background: var(--secondary-color);
+    font-weight: var(--font-weight-medium);
+    transition: 0.3s ease;
+ }
+
+ /* This is about the hover_Animation for those BUTTON and CONTACT-US elements... */
+ .hero-setion .hero-details .button:hover, 
+ .hero-setion .hero-details .contact-us{
+    color: var(--white-color);
+    border-color: var(--white-color);
+    background: transparent;
+ }
+
+ /* This is about the CONTACT-US Button Hover_Animation.... */
+ .hero-setion .hero-details .contact-us:hover {
+     color: var(--white-color);
+    border-color: var(--secondary-color);
+    background: var(--secondary-color);
+ }
+
+ /* This is about Coffee IMAGE in the section element....  */
+ .hero-setion .hero-image-wraper{
+    max-width: 500px;
+    margin-right: 30px;
+ }
+
+    /* ABOUT SECTION STYLING  */
+
+  /* This is the CONTAINER_Section of all the section elements....   */
+ .about-section {
+    padding: 120px 0;
+    background: var(--light-pink-color);
+ }
+
+ /* This is SECTION that contains all the details, like image,text, and all .... */
+ .about-section .section-content{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: space-between;
+ }
+
+ /* This is about the IMAGE from 'About Section' elements.... */
+ .about-section .about-image-wrapper .about-image{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: var(--border-radius-circle);
+ }
+
+ /* this is from ABOUT-SECTION specifically the Title class .... */
+ .about-section .about-details .section-title {
+    padding: 0;
+ }
+
+ /* this is for 'ABOUT SECTION' details */
+ .about-section .about-details {
+    max-width: 50%;
+ }
+
+ /* This is about the (Paragraph) from our hero_details... */
+ .about-section .about-details .text {
+    line-height: 30px;
+    margin: 50px 0 30px;
+    text-align: center;
+    font-size: var(--font-size-m);
+ }
+
+ /* This is about a kind of CONTAINER the 'Social media' links elements... */
+ .about-section .social-link-list{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+ }
+
+ /* This about the LINKS items specifically fb,IG with X .... */
+ .about-section .social-link-list .social-link{
+    color: var(---primary-color);
+    font-size: var(--font-size-1);
+    transition: 0.2s ease;
+ }
+
+  /* This about the LINKS items specifically fb,IG with X 
+  with the animations color.... */
+ .about-section .social-link-list .social-link:hover{
+    color: var(--secondary-color);
+ }
+
+/* MENU SECTION STYLING */
+
+/* This is the 'CONTAINER Menu-section' for all the elements.... */
+.menu-section{
+   color: var(--white-color);
+   background-color: var(--dark-color);
+   padding: 50px 0 100px;
+
+} 
+/* This is the 'ul-un-ordered list-Menu-list for items....  */
+.menu-section .menu-list{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 110px;
+   align-items: center;  
+   justify-content: space-between;
+}
+/* This is the 'Menu-List-ITEM' in the list styling.... */
+.menu-section .menu-list .menu-item{
+   display: flex;
+   align-items: center;
+   text-align: center;
+   flex-direction: column;
+   justify-content: space-between;
+   width: calc(100% / 3 - 110px);
+
+}
+/* This is the 'Menu-list-item for IMAGE item for each list styling.... */
+.menu-section .menu-list .menu-item .menu-image{
+   max-width: 83%;
+   aspect-ratio: 1;
+   margin-bottom: 15px;
+   object-fit: contain;
+}
+
+/* This is the "heading-3 text from menu-item" styling element... */
+.menu-section .menu-list .menu-item .name{
+   margin: 12px 0;
+   font-size: var(--font-size-1);
+   font-weight: var(--font-weight-semibold);
+}
+
+/* This is the "Paragraph text from menu-item" styling element... */
+.menu-section .menu-list .menu-item .text{
+
+   font-size: var(--font-size-m);
+}
+
+
+
+/* Responsive media query code for max width 1024px  */
+ @media screen and (max-width: 1024px){
+
+   /* this about the menu-list in the small screen size feature... */
+   .menu-section .menu-list {
+      gap: 60px;
+   }
+/* this is about the "menu-item" in the small screen size..... */
+   .menu-section .menu-list .menu-item{
+      width: calc(100% / 3 - 60px);
+   }
+ }
+
+
+ /* Here we make the site to be available and visible in proper way even in the Mobile phone....  */
+ /* Responsive media query code for max width 900px  */
+ @media screen and (max-width: 900px) {
+
+    :root{
+        --font-size-m: 1rem;
+        --font-size-1: 1.3rem;
+        --font-size-xl: 1.5rem;
+        --font-size-xxl: 1.8rem;
+    }
+
+    body.show-mobile-menu header::before {
+        content: "";
+        position: fixed;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 100%;
+        backdrop-filter: blur(5px);
+        background: rgba(0, 0, 0, 0.2);
+    }
+
+
+     /* This is about the MENU Close and Open button 
+     from NAV especially for Mobile Phones device .... */
+    .navbar :where(#menu-close-button, #menu-open-button){
+        display: block;
+        font-size: var(--font-size-1);
+    }
+
+    .navbar #menu-close-button {
+        position: absolute;
+        right: 30px;
+        top: 30px;
+    }
+
+    .navbar #menu-open-button {
+        color: var(--white-color);
+    }
+
+    .navbar .nav-menu{
+        display: block;
+        position: fixed;
+        left: -300;
+        top: 0;
+        width: 300px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 100px;
+        background: var(--white-color);
+        transition: left 0.2s ease;
+    }
+
+    body.show-mobile-menu .navbar .nav-menu{
+        left: 0;
+
+    }
+ 
+
+ /* This is about  */
+  .navbar .nav-menu .nav-link {
+    color: var(--dark-color);
+    display: block;
+    margin-top: 17px;
+    font-size: var(--font-size-1);
+
+  }
+
+  /* Now we go with the HERO SECTION for small screen... */
+  .hero-setion .section-content {
+    gap: 50px;
+    text-align: center;
+    padding: 30px 20px 20px;
+    flex-direction: column-reverse;
+    justify-content: center;
+  }
+
+  .hero-setion .hero-details .subtitle:is(.subtitle, .description), 
+  .about-section .about-details {
+        max-width: 100%;
+  }
+
+  .hero-setion .hero-details .buttons {
+    justify-content: center;
+  }
+
+  .hero-setion .hero-image-wraper {
+    max-width: 270px;
+    margin-right: 0;
+  }
+
+  .about-section .section-content{
+    gap: 70px;
+    flex-direction: column;
+  }
+
+  .about-section .about-image-wrapper .about-image{
+    width: 100%;
+    height: 100%;
+    max-width: 250px;
+    aspect-ratio: 1;
+
+  }
+
+     /* this about the menu-list in the small screen size feature... */
+   .menu-section .menu-list {
+      gap: 30px;
+   }
+/* this is about the "menu-item" in the small screen size..... */
+   .menu-section .menu-list .menu-item{
+      width: calc(100% / 2 - 30px);
+   }
+
+   .menu-section .menu-list .menu-item .menu-image{
+      max-width: 200px;
+ }
+
+}
+
+/* Responsive media query code for max width 640px, for 
+this small size screen device */
+ @media screen and (max-width: 640px) {
+
+    .menu-section .menu-list {
+      gap: 60px;
+   }
+
+   .menu-section .menu-list .menu-item {
+      width: 100%
+   }
+ }
+
