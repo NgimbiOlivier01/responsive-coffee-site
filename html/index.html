@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coffee Website</title>
     <link rel="stylesheet" href="../css/style.css">
-    <!-- Linking Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/
-font-awesome/6.6.0/css/all.min.css">
+<!-- Linking Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<!-- Linking Swiper CSS (Maybe that one for swipping images through the page....)-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 </head>
 <body>
             <!-- HEADER / NAVBAR CONTENTS -->
@@ -40,10 +41,10 @@ font-awesome/6.6.0/css/all.min.css">
                     <a href="#" class="nav-link">Contact</a>
                 </li>
             </ul>
+
+         <button id="menu-open-button" class="fas fa-bars"></button>
+
         </nav>
-
-        <button id="menu-open-button" class="fas fa-bars"></button>
-
     </header>
 
         <main>
@@ -148,50 +149,60 @@ font-awesome/6.6.0/css/all.min.css">
          <section class="testimonials-section">
             <h2 class="section-title">Testimonials</h2>
             <div class="section-content">
-                <div class="slider-container">
+                <div class="slider-container swiper">
                     <div class="slider-wrapper">
-                        <ul class="testimonials-list">
-                            <li class="testimonial">
+                        <ul class="testimonials-list swiper-wrapper">
+                            <li class="testimonial swiper-slide">
                                 <img src="../images/user-1.jpg" 
                                 alt="User" class="user-image">
                                 <h3 class="name">Sarah Johnson</h3>
                                 <i class="feedback">"Loved the French roast. Perfectly balanced and rich. will order again!"</i>
                             </li>
 
-                            <li class="testimonial">
+                            <li class="testimonial swiper-slide">
                                 <img src="../images/user-2.jpg" 
                                 alt="User" class="user-image">
                                 <h3 class="name">James Wilson</h3>
                                 <i class="feedback">"Great espresso blend! smooth and bold flavor. Fast shipping too!"</i>
                             </li>
 
-                            <li class="testimonial">
+                            <li class="testimonial swiper-slide">
                                 <img src="../images/user-3.jpg" 
                                 alt="User" class="user-image">
                                 <h3 class="name">Michael Brown</h3>
                                 <i class="feedback">"Fantastic mocha flavor. fresh and aromatic. Quick shiping!"</i>
                             </li>
 
-                            <li class="testimonial">
+                            <li class="testimonial swiper-slide">
                                 <img src="../images/user-4.jpg" 
                                 alt="User" class="user-image">
                                 <h3 class="name">Emily Harris</h3>
                                 <i class="feedback">"Excellent quality! Fresh beans and quick delevery. Highly recommend."</i>
                             </li>
 
-                            <li class="testimonial">
+                            <li class="testimonial swiper-slide">
                                 <img src="../images/user-5.jpg" 
                                 alt="User" class="user-image">
                                 <h3 class="name">Anthony Thomson</h3>
                                 <i class="feedback">"Best decaf I've tried! Smooth and flavorful. Arrived promptly."</i>
                             </li>
                         </ul>
+
+                          <div class="swiper-pagination"></div>
+                          <div class="swiper-slide-button swiper-button-prev"></div>
+                          <div class="swiper-slide-button swiper-button-next"></div>
                     </div>
                 </div>
             </div>
          </section>
         </main>
 
-        <script src="/responsive-coffee-website/javascript/script.js"></script>
+        <!-- <script src="../javascript/script.js"></script> -->
+
+        <!-- Linking Swiper CSS (Maybe that one for swipping images through the page....)-->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+        <!-- Linking Swiper Custom (Maybe that one for swipping images through the page....)-->
+        <script src="../javascript/script.js"></script>
 </body>
 </html>

@@ -338,6 +338,11 @@ header .navbar{
      background: var(--light-pink-color);
 }
 
+.testimonials-section .slider-wrapper{
+   overflow: hidden;
+   margin: 0 60px 50px;
+}
+
 /* This is about Testimonial and Ul-ordered test list... */
 .testimonials-section .testimonial {
    display: flex;
@@ -365,6 +370,39 @@ header .navbar{
    line-height: 25px;
 }
 
+/* This is about pagination circle bullet from the scrolling images side.... */
+.testimonials-section .swiper-pagination-bullet{
+   width: 15px;
+   height: 15px;
+   opacity: 1;
+   background: var(--secondary-color);
+}
+
+/* This is about NEXT & PREVIOUS icon slider for animation effects....  */
+.testimonials-section .swiper-slide-button{
+   margin-top: -50px;
+   color: var(--secondary-color);
+   transition: 0.3s ease;
+}
+
+/* This is about NEXT & PREVIOUS icon slider for animation.... */
+.testimonials-section .swiper-slide-button:hover{
+   color: var(--primary-color);
+   
+}
+
+
+           /* From AI  */
+/* .testimonials-section .slider-wrapper {
+    overflow: hidden;
+    margin: 0 60px 50px;
+}
+
+.testimonials-section .swiper-pagination-bullet-active {
+    background: #0072ff;
+} */
+             /* AI..... */
+
 /* Responsive media query code for max width 1024px  */
  @media screen and (max-width: 1024px){
 
@@ -382,6 +420,12 @@ header .navbar{
  /* Here we make the site to be available and visible in proper way even in the Mobile phone....  */
  /* Responsive media query code for max width 900px  */
  @media screen and (max-width: 900px) {
+
+   /* This is AI.... */
+   .testimonials-section .slider-wrapper {
+    margin: 0 40px 50px;
+}
+     /* From AI... */
 
     :root{
         --font-size-m: 1rem;
@@ -422,7 +466,8 @@ header .navbar{
     .navbar .nav-menu{
         display: block;
         position: fixed;
-        left: -300;
+
+        left: -300px;
         top: 0;
         width: 300px;
         height: 100%;
@@ -511,5 +556,15 @@ this small size screen device */
    .menu-section .menu-list .menu-item {
       width: 100%
    }
+
+   /* This is about hide the slide buttons on small screens..... */
+   .testimonials-section .slider-wrapper{
+      margin: 0 0 30px;
+   }
+   /* This is about hide the slide buttons on small screens..... */
+   .testimonials-section .swiper-slide-button{
+      display: none;
+
  }
 
+ }
