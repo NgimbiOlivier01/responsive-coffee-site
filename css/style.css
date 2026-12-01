@@ -44,6 +44,10 @@
 
 }
 
+html{
+   scroll-behavior: smooth;
+}
+
 /* Stylings for the whole site for these elements.....  */
 ul{
     list-style: none;
@@ -345,6 +349,7 @@ header .navbar{
 
 /* This is about Testimonial and Ul-ordered test list... */
 .testimonials-section .testimonial {
+   user-select: none;
    display: flex;
    padding: 35px;
    text-align: center;
@@ -503,6 +508,43 @@ header .navbar{
          background: transparent;
     }
    
+
+      /* FOOTER SECTION STYLING..... */
+
+    .footer-section{
+      padding: 20px 0;
+      background: var(--dark-color);
+    }  
+
+    .footer-section .section-content{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .footer-section :where(.opyright-text, .social-link, .policy-link){
+      color: var(--white-color);
+      transition: 0.2s ease;
+    }
+
+    .footer-section .social-link-list{
+      display: flex;
+      gap: 25px;
+    }
+
+    .footer-section .social-link-list .social-link{
+      font-size: var(--font-size-1);
+    }
+
+    .footer-section .social-link-list .social-link:hover, 
+    .footer-section .social-link-list .social-link:hover{
+      color: var(--secondary-color);
+    }
+
+    .footer-section .policy-text .separator{
+         margin: 0 5px;
+         color: var(--white-color);
+    }
 
            /* From AI  */
 /* .testimonials-section .slider-wrapper {
@@ -697,5 +739,10 @@ this small size screen device */
       display: none;
 
  }
+
+  .footer-section .section-content{
+   flex-direction: column;
+   gap: 20px;
+  }
 
  }
